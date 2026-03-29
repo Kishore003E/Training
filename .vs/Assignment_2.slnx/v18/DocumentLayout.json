@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|c:\\users\\kicha\\source\\repos\\assignment_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|c:\\users\\kicha\\source\\repos\\assignment_2\\dayconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|solutionrelative:dayconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|c:\\users\\kicha\\source\\repos\\assignment_2\\digitprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|solutionrelative:digitprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|c:\\users\\kicha\\source\\repos\\assignment_2\\arrayoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|solutionrelative:arrayoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|c:\\users\\kicha\\source\\repos\\assignment_2\\stringoperations..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{346DE32F-B4E1-4B0C-AB89-F9CB499C53A0}|Assignment_2.csproj|solutionrelative:stringoperations..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StringOperations..cs",
+              "DocumentMoniker": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\StringOperations..cs",
+              "RelativeDocumentMoniker": "StringOperations..cs",
+              "ToolTip": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\StringOperations..cs",
+              "RelativeToolTip": "StringOperations..cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T04:11:03.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArrayOperations.cs",
+              "DocumentMoniker": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\ArrayOperations.cs",
+              "RelativeDocumentMoniker": "ArrayOperations.cs",
+              "ToolTip": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\ArrayOperations.cs",
+              "RelativeToolTip": "ArrayOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T04:10:48.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DayConverter.cs",
+              "DocumentMoniker": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\DayConverter.cs",
+              "RelativeDocumentMoniker": "DayConverter.cs",
+              "ToolTip": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\DayConverter.cs",
+              "RelativeToolTip": "DayConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T04:10:30.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DigitPrinter.cs",
+              "DocumentMoniker": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\DigitPrinter.cs",
+              "RelativeDocumentMoniker": "DigitPrinter.cs",
+              "ToolTip": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\DigitPrinter.cs",
+              "RelativeToolTip": "DigitPrinter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T04:10:15.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\kicha\\source\\repos\\Assignment_2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:13:00.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
